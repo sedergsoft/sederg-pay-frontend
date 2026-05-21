@@ -1,0 +1,33 @@
+# Logs
+logs/
+*.log
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+dist/
+dist-ssr/
+*.local
+
+# Misc
+.DS_Store
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.project
+.classpath
+*.launch
+.c9/
+*.swp
+*.swo
+*~
